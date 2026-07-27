@@ -73,6 +73,7 @@ Subdirectories:
 - **`think-exp/`**: Judgements from participants from "just thinking" about the game (before any play). 
   - `human_data.csv` contains processed human judgements for the outcome prediction and funness experiments. Each row is one game, with judgements from participants and other details e.g., rxn time, scratchpad data, etc. Example loading to access participant scratchpad, experience, etc is in `analysis/process_human.ipynb`
   - If you would like an even more processed version focused just on judgements, take a look at `analysis/final_processed_res/human_processed.json` (which has keys per game and participant judgements). You can see example loading in `demo.ipyb`
+  - If you would like the minimally processed version before per-game outlier filtering, you can access `human_data_minimal_filter.csv`.
 
 - **`play-exp/`**: Participants played each other live in one match of a set of games
   - Main data: `human-v-human/final_agg.json`
